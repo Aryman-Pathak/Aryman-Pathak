@@ -25,5 +25,3 @@ I am looking for internships in networking, security or backend development.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/aryman-pathak)
-
-I am also Joint Secretary of the Quiz Society, IIT Jodhpur.
